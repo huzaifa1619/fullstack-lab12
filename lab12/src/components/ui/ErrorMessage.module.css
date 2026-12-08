@@ -1,0 +1,13 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid #e7c7c4;
+  color: var(--danger);
+  background: var(--danger-light);
+}
+
+.text { margin: 0; font-size: .9rem; }

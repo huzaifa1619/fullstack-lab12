@@ -1,0 +1,216 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #20342b;
+  background: #f7f7f0;
+  line-height: 1.5;
+  --ink: #20342b;
+  --muted: #57675f;
+  --line: #dce1d7;
+  --surface: #fff;
+  --green: #215d47;
+  --green-dark: #194a38;
+  --green-light: #edf4ec;
+  --danger: #9d3538;
+  --danger-light: #fcf2f0;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body { margin: 0; }
+
+button, input, textarea { font: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+input:not([type="checkbox"]), textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 12px;
+  border: 1px solid #cbd5cc;
+  border-radius: 7px;
+  background: #fcfdfb;
+  color: var(--ink);
+}
+
+input::placeholder, textarea::placeholder { color: #627268; }
+
+input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: var(--green);
+}
+
+textarea { resize: vertical; }
+
+section[id] { scroll-margin-top: 22px; }
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 34px;
+  margin-bottom: 10px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  letter-spacing: -.025em;
+}
+
+.result-count {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: .81rem;
+  font-weight: 650;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.empty-state {
+  margin: 16px 0 0;
+  padding: 21px 10px;
+  border: 1px dashed #cbd5cc;
+  border-radius: 8px;
+  background: #f8faf6;
+  color: var(--muted);
+  font-size: .92rem;
+  text-align: center;
+}
+
+.task-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 8px;
+}
+
+.task-filters { margin-top: 16px; }
+
+.task-list, .comments ul {
+  padding: 0;
+  margin: 12px 0 0;
+  list-style: none;
+}
+
+.task-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.task-row:last-child { border-bottom: 0; }
+
+.task-row label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.task-row input { flex: none; }
+.task-row span { overflow-wrap: anywhere; }
+
+.task-done {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.task-footer, .pagination, .post-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.task-footer p, .pagination p, .post-form-footer span {
+  margin: 0;
+  color: var(--muted);
+  font-size: .84rem;
+}
+
+.post-stack, .post-form {
+  display: grid;
+  gap: 14px;
+}
+
+.post-form label {
+  display: grid;
+  gap: 5px;
+  font-size: .87rem;
+  font-weight: 650;
+}
+
+.post-form input, .post-form textarea {
+  font-weight: 400;
+  font-size: .95rem;
+}
+
+.post-form-footer { justify-content: flex-start; gap: 14px; }
+.list-status, .pagination { margin-top: 16px; }
+
+.post-body {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.comments {
+  margin-top: 17px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.comments h4, .comments p { margin: 0; }
+.comments ul { display: grid; gap: 9px; }
+.comments li { display: grid; }
+.comments strong { font-size: .9rem; }
+.comments li span { color: var(--muted); font-size: .85rem; }
+
+.users { margin-top: 32px; }
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 13px;
+  margin-top: 12px;
+}
+
+.user-email {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: .88rem;
+  overflow-wrap: anywhere;
+}
+
+.user-fields {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  font-size: .86rem;
+}
+
+.user-fields div {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 5px;
+}
+.user-fields dt { color: var(--muted); }
+.user-fields dd { margin: 0; overflow-wrap: anywhere; }

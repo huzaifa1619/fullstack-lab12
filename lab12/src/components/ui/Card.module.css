@@ -1,0 +1,22 @@
+.card {
+  padding: 17px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 2px 5px #1e342b08;
+}
+
+.title {
+  margin: 0 0 9px;
+  font-size: 1.05rem;
+}
+
+.footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 430px) {
+  .card { padding: 13px; }
+}

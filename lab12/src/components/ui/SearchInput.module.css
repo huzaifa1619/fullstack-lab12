@@ -1,0 +1,9 @@
+.field {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  font-size: .87rem;
+  font-weight: 650;
+}
+
+.field input { font-weight: 400; font-size: .95rem; }
